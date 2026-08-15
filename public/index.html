@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Giallo Scores - Futbol: Fixture, Posiciones y Resultados</title>
+  <meta name="description" content="Giallo Scores: resultados en vivo, fixture y tabla de posiciones del futbol argentino e internacional. Creado por Lorenzo Giamborino." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23ff7a18'/><text x='16' y='22' font-size='18' font-family='Arial' font-weight='900' text-anchor='middle' fill='%23000'>G</text></svg>" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <div class="logo">G</div>
+      <div>
+        <div>GIALLO SCORES</div>
+        <small>Futbol: Fixture · Posiciones · Resultados</small>
+      </div>
+    </div>
+    <div class="spacer"></div>
+    <div class="author">Creado por Lorenzo Giamborino</div>
+  </header>
+
+  <nav class="leaguebar" id="leaguebar"></nav>
+
+  <div class="layout">
+    <main>
+      <div class="tabs" id="tabs">
+        <button data-tab="fixture" class="active">FIXTURE Y TABLAS</button>
+        <button data-tab="results">RESULTADOS</button>
+        <button data-tab="standings">POSICIONES</button>
+      </div>
+
+      <div id="main-content">
+        <div class="loader"><span class="spin"></span><div style="margin-top:8px">Cargando…</div></div>
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="panel">
+        <h2>Partidos de hoy</h2>
+        <div id="today-list" class="day-list">
+          <div class="loader"><span class="spin"></span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2>Próximos partidos</h2>
+        <div id="next-list" class="day-list">
+          <div class="loader"><span class="spin"></span></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="footer">
+    <b>Giallo Scores</b> &middot; Datos proporcionados por TheSportsDB &middot; Creado por <b>Lorenzo Giamborino</b>
+  </footer>
+
+  <div class="modal" id="team-modal">
+    <div class="box" id="team-modal-box"></div>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
